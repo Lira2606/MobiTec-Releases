@@ -1,17 +1,18 @@
 {
   "app": "MobiTec",
-  "versionName": "2.4.31",
-  "versionCode": 53,
+  "versionName": "2.4.32",
+  "versionCode": 54,
   "minimumVersionCode": 20,
   "mandatory": false,
-  "title": "Versão 2.4.31 - Recolhimento de Midiabox, Novo Layout de Modais e Sincronização de Frota",
-  "apkUrl": "https://github.com/Lira2606/MobiTec-Releases/releases/download/v2.4.31/MobiTec.apk",
-  "releasePageUrl": "https://github.com/Lira2606/MobiTec-Releases/releases/tag/v2.4.31",
+  "title": "Versão 2.4.32 - Todas as OSs em Andamento Visíveis no App",
+  "apkUrl": "https://github.com/Lira2606/MobiTec-Releases/releases/download/v2.4.32/MobiTec.apk",
+  "releasePageUrl": "https://github.com/Lira2606/MobiTec-Releases/releases/tag/v2.4.32",
   "changes": [
+    "OSs em Andamento Completas: Corrigido o problema em que OSs em andamento/abertas mais antigas não apareciam no app; agora todas são carregadas do servidor",
     "Recolhimento de Midiabox nas Tarefas: Nova opção na conclusão de OS de Midiabox para registrar recolhimento (Midiabox ou MobiBox Azul) direto em Entrada de Equipamento",
-    "Sincronização de Viagem Fechada pela Web: O app agora verifica no servidor e encerra automaticamente lembretes de viagens já finalizadas pelo sistema Web",
-    "Repaginada Geral de Layout e Modais: Novos seletores modernos no Envio de Insumos, dock inferior flutuante, cabeçalhos/rodapés padronizados e fim da faixa preta nos modais Android",
-    "Diário de Bordo Fluido: Busca instantânea de OS/Escolas e rolamento inteligente com teclado sem nenhum pisca na tela",
-    "Estabilidade na Foto do Perfil: Correção definitiva da imagem piscando no quadro do Perfil"
+    "Sincronização de Viagem Fechada pela Web: O app encerra automaticamente lembretes de viagens já finalizadas pelo sistema Web",
+    "Repaginada Geral de Layout e Modais: Novos seletores modernos, dock inferior flutuante, cabeçalhos/rodapés padronizados e fim da faixa preta nos modais Android",
+    "Diário de Bordo Fluido: Busca instantânea de OS/Escolas e rolamento inteligente com teclado sem pisca",
+    "Estabilidade na Foto do Perfil: Correção da imagem piscando no Perfil"
   ]
 }
